@@ -60,7 +60,7 @@ const Navigation = ({ navigation, navigationToggle }) => {
                 transform: `translateX(${subMenu !== null ? "-100" : "0"}%)`,
               }}
             >
-              <li>
+              {/* <li>
                 <a
                   href="#"
                   onClick={(e) => {
@@ -74,193 +74,35 @@ const Navigation = ({ navigation, navigationToggle }) => {
                     <img src="/svg/down.svg" alt="" className="fn__svg" />
                   </span>
                 </a>
-                <ul className="sub-menu">
-                  <li>
-                    <a
-                      href="#"
-                      className="prev"
-                      onClick={() => setSubMenu(null)}
-                    >
-                      <span className="creative_link">
-                        <img src="/svg/down.svg" alt="" className="fn__svg" />
-                        Home
-                      </span>
-                    </a>
-                  </li>
-
-                  <li>
-                    <Link href="/">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">#1 3D Carousel</span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/index-2">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">
-                          #2 Bended Carousel
-                        </span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/index-3">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">
-                          #3 Video Background
-                        </span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/index-4">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">#4 Water Effect</span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/index-5">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">
-                          #5 Simple Carousel
-                        </span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/index-6">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">
-                          #6 Fullscreen Slider
-                        </span>
-                      </a>
-                    </Link>
-                  </li>
-                </ul>
-              </li>
+               
+              </li> */}
               <li>
-                <Link href="/nft/1">
+                <Link href="#nft/1">
                   <a onClick={() => navigationToggle(false)}>
                     <span className="creative_link">Mint Page</span>
                   </a>
                 </Link>
               </li>
               <li>
-                <Link href="/collection">
+                <Link href="#collection">
                   <a onClick={() => navigationToggle(false)}>
                     <span className="creative_link">Collection</span>
                   </a>
                 </Link>
               </li>
-              <li>
-                <a
-                  href="#"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    setSubMenu("pages");
-                  }}
-                  className={`${subMenu == "pages" ? "active" : ""}`}
-                >
-                  <span className="creative_link">
-                    Pages
-                    <img src="/svg/down.svg" alt="" className="fn__svg" />
-                  </span>
-                </a>
-                <ul className="sub-menu">
-                  <li>
-                    <a
-                      href="#"
-                      className="prev"
-                      onClick={() => setSubMenu(null)}
-                    >
-                      <span className="creative_link">
-                        <img src="/svg/down.svg" alt="" className="fn__svg" />
-                        Pages
-                      </span>
-                    </a>
-                  </li>
-
-                  <li>
-                    <Link href="/coming-soon">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">Coming Soon</span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/404">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">404 Page</span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/protected">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">Protected Page</span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/no-results">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">Search No Results</span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/cookies">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">Cookies</span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/policy">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">Privacy Policy</span>
-                      </a>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/terms-conditions">
-                      <a onClick={() => navigationToggle(false)}>
-                        <span className="creative_link">
-                          Terms &amp; Conditions
-                        </span>
-                      </a>
-                    </Link>
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <Link href="/blog">
-                  <a onClick={() => navigationToggle(false)}>
-                    <span className="creative_link">Blog</span>
-                  </a>
-                </Link>
-              </li>
-              <li>
-                <Link href="/blog-single">
-                  <a onClick={() => navigationToggle(false)}>
-                    <span className="creative_link">Blog Single</span>
-                  </a>
-                </Link>
-              </li>
+           
             </ul>
           </div>
           <div className="info_holder">
             <div className="copyright">
               <p>
-                Copyright 2022 - Designed &amp; Developed by{" "}
+                Powered by{" "}
                 <a
-                  href="https://themeforest.net/user/codeefly/portfolio"
+                  href=""
                   target="_blank"
                   rel="noreferrer"
                 >
-                  CodeeFly
+                  Mecha Labs
                 </a>
               </p>
             </div>

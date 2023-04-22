@@ -35,7 +35,7 @@ const Header = ({ walletToggle, navigationToggle }) => {
               </li>
               <li>
                 <Link href="/#about">
-                  <a className="creative_link">The Derug</a>
+                  <a className="creative_link">The Lore</a>
                 </Link>
               </li>
               <li>
