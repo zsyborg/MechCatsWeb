@@ -154,12 +154,6 @@ const HeroSlider = () => {
               <li className="next" data-index={3}>
                 <div className="item has_video">
                   <img src="/img/1x1.jpg" alt="" />
-                  <a
-                    className="popup-youtube metaportal_fn_videobutton"
-                    href="https://www.youtube.com/embed/7e90gBu4pas"
-                  >
-                    <img src="/svg/play.svg" alt="" className="fn__svg" />
-                  </a>
                   <div className="item_in">
                     <div className="img" data-bg-img="/img/slider/3.png" />
                   </div>
