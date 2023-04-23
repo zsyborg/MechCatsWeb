@@ -1305,7 +1305,7 @@ a.full_link{
 	margin: 0;
 	font-size: 24px;
 	line-height: 34px;
-	margin-bottom: 41px;
+	/* margin-bottom: 41px; */
 }
 
 
@@ -1429,7 +1429,7 @@ a.full_link{
 	display: -ms-flex;
 	display: -o-flex;
 	display: flex;
-	margin-bottom: 150px;
+	margin-bottom: 80px;
 }
 .fn_cs_about .left_part{
 	width: 57%;
@@ -1711,13 +1711,17 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 }
 .fn_cs_video.bg a:hover .icon{
 	transform: scale(.4);
+	-webkit-transform:;
+	-moz-transform:;
+	-ms-transform:;
+	-o-transform:;
 }
 
 
 
 
 #about{
-	padding: 150px 0;
+	padding: 10px 0;
 }
 
 
@@ -5708,10 +5712,10 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 
 /* Since v3.0 */
 #roadmap{
-	padding: 144px 0 150px 0;
+	/* padding: 144px 0 150px 0; */
 }
 #roadmap .fn__maintitle {
-    margin-bottom: 140px;
+    margin-bottom: 40px;
 }
 .fn_cs_roadmap .step_holder{
 	padding: 50px;

@@ -224,14 +224,14 @@ const HeroSlider = () => {
           <br/><br/>
 At MechCats, we believe in offering a completely novel experience to our users with unparalleled rewards. Our collection boasts of meticulously crafted cats, inspired by the cyberpunk era, and is a perfect blend of art and technology. The art of the project is crafted by a passionate and talented artist knon as EternalsEko.
           </p>
-          <a
+          {/* <a
             href="https://opensea.io/"
             className="metaportal_fn_button"
             target="_blank"
             rel="noreferrer"
           >
             <span>Buy On Secondary</span>
-          </a>
+          </a> */}
         </div>
         {/* !Description */}
       </div>

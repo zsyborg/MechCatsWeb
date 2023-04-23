@@ -17,7 +17,7 @@ const Index = () => {
       {/* <FunFacts /> */}
       {/* !Fun Facts */}
       {/* About Section */}
-      {/* <About /> */}
+      <About />
       {/* !About Section */}
       {/* Section Divider */}
       {/* <SectionDivider /> */}
@@ -29,7 +29,7 @@ const Index = () => {
       {/* <SectionDivider /> */}
       {/* !Section Divider */}
       {/* Section RoadMap */}
-      <RoadMapSlider />
+      {/* <RoadMapSlider /> */}
       {/* !Section RoadMap */}
       {/* Section Divider */}
       {/* <SectionDivider /> */}
