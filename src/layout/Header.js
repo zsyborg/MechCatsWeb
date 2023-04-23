@@ -19,10 +19,10 @@ const Header = ({ walletToggle, navigationToggle }) => {
             </div>
             <div className="logo">
               <Link href="/">
-                {/* <a>
-                  <img src="/img/logo.png" alt="" />
-                </a> */}
-                <h2 className="mt-3">MECHCATS</h2>
+                <a>
+                  <img src="/img/logo.png" width={222} alt="" />
+                </a>
+                {/* <h2 className="mt-3">MECHCATS</h2> */}
               </Link>
             </div>
           </div>

@@ -125,11 +125,13 @@ const HeroSlider = () => {
       <div className="container">
         <h3
           className="fn__maintitle big"
-          data-text="MechCats"
+          data-text=""
           data-align="center"
         >
-          MechCats
+          
+        <img src="/img/logo.png" width={444} alt="" />
         </h3>
+
         {/* Slider */}
         <div className="fn_cs_slider" data-responsive="on">
           <div className="slider_top">
