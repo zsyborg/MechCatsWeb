@@ -28,14 +28,13 @@ const About = () => {
             </div>
             <div className="desc">
               <p>
-                As the first dawn of MechCats arrival, over 4444
-                Sphynx Species were seen walking the planet Earth. Battling their way against the atrocities of Area 52
-              </p>
-              <p>
-                The artwork has been hand-drawned by Ekans Eko in the traditional anime style.
-              </p>
-              <p>
-                The war has always been raging between Area 52 & MechCats. Both upgrading themselves in numerous ways possible. GIving hodlers the advantage to get an upper hand in the fight. Join the Revolution!
+              In the year 3050, a team of explorers were sent on a mission to a distant planet to investigate unusual readings of unknown technological signals. After landing on the planet, they discovered a race of highly advanced humanoid felines they called the "Mechcats." These Mechcats had evolved to live symbiotically with machines and had integrated advanced bio-engineering technologies into their physiology.
+</p>
+<p>
+At first, their society appeared to be paradise. The Mechcats had eliminated disease and hunger and had established a self-sufficient and cybernetic utopia. However, the explorers soon discovered that the Mechcats' civilization had fallen into disarray. In the pursuit of the highest levels of technological advancement, the Mechcats had abandoned the natural world and become overly reliant on their cybernetic enhancements, leading to social and ethical decay within their society.
+</p>
+<p>
+The Mechcats were fascinated with the concept of NFTs and saw them as a way to showcase their unique connection to machines and cybernetics. They enlisted the explorers to help them create a collection of digital entities that would represent the Mechcat way of life. That's how the Mechcats NFT collection was born, a never-before-seen glimpse into a world where feline cybernetics reign supreme. Each Mechcat NFT represents a different aspect of their society, from their technology and weapons to their unique abilities and adaptations.
               </p>
             </div>
             <a
