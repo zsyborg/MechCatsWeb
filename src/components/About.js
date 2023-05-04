@@ -1,4 +1,5 @@
-import { Link, Image } from "next/link";
+import Link from "next/link";
+import Image from 'next/image';
 const About = () => {
   return (
     <section id="about">
@@ -6,9 +7,9 @@ const About = () => {
       <div className="fn_cs_about">
         <div className="left_part">
           <div className="img">
-            <div className="img_in" data-bg-img="/img/collection/1528.png">
-              <Image src="/img/collection/1528.png" alt="" />
-            </div>
+            {/* <div className="img_in" data-bg-img="/img/collection/1528.png"> */}
+              {/* <img src="/img/collection/1528.png" alt="cat" /> */}
+            {/* </div> */}
           </div>
           <div className="bg_overlay">
             <div className="bg_color" />
