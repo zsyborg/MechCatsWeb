@@ -44,8 +44,8 @@ const Header = ({ walletToggle, navigationToggle }) => {
                 </Link>
               </li>
               <li>
-                <Link href="/#stake">
-                  <a className="creative_link">Stake</a>
+                <Link href="/whitepaper">
+                  <a className="creative_link">White Paper</a>
                 </Link>
               </li>
               <li>
