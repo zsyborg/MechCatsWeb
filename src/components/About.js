@@ -7,7 +7,7 @@ const About = () => {
         <div className="left_part">
           <div className="img">
             <div className="img_in" data-bg-img="/img/collection/1528.png">
-              <img src="/img/collection/1528.png" alt="" />
+              <Image src="/img/collection/1528.png" alt="" />
             </div>
           </div>
           <div className="bg_overlay">
@@ -114,7 +114,7 @@ export const About2 = () => (
         className="popup-youtube"
         href="https://www.youtube.com/embed/7e90gBu4pas"
       >
-        <img src="/svg/play.svg" alt="" className="fn__svg" />
+        <Image src="/svg/play.svg" alt="" className="fn__svg" />
       </a>
     </div>
     <div className="container">
