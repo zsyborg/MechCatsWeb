@@ -1,0 +1,54 @@
+{
+    "name": "MechCats Jedi",
+    "symbol": "MECHCATS",
+    "description": "Welcome to the MechCats, a futuristic Cyberpunk collection to revolutionize the concept of NFTs. Cats have upgraded themselves to use the newest of Solana tech stack and will inturn provide tools and services to improve the eco-system",
+    "seller_fee_basis_points": 777,
+    "image": "https://www.mechcats.xyz/img/collection/jedi.png",
+    "external_url": "https://mechcats.xyz",
+    "edition": 383,
+    "attributes": [
+        {
+            "trait_type": "Background",
+            "value": "Lost Planet"
+        },
+        {
+            "trait_type": "Skin",
+            "value": "Transparent Purple"
+        },
+        {
+            "trait_type": "Clothes",
+            "value": "Charged Up"
+        },
+        {
+            "trait_type": "Headwear",
+            "value": "Antler"
+        },
+        {
+            "trait_type": "Typography",
+            "value": "Jedi"
+        }
+    ],
+    "properties": {
+        "files": [
+            {
+                "uri": "https://www.mechcats.xyz/img/collection/Jedi.png",
+                "type": "image/png"
+            }
+        ],
+        "category": "image",
+        "creators": [
+            {
+                "address": "HPuTgf6ssC4NoHyFpE8zJPyCvtyxneKvGpCaVfy5WZZD",
+                "share": 60
+            },
+            {
+                "address": "76GxzSL3sVS9yDyLg8KV7ntC49XDTjx7EKfVMwvMCQDq",
+                "share": 20
+            },
+            {
+                "address": "pip8vrFDZQtsnDp1G8nAKKuZQcmyzyPymaQxntvB5uB",
+                "share": 20
+            }
+        ]
+    }
+}

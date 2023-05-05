@@ -1,0 +1,50 @@
+{
+    "name": "MechCats #255",
+    "symbol": "MECHCATS",
+    "description": "Welcome to the MechCats  Project, a futuristic Cyberpunk collection to revolutionize the concept of NFTs. We are proud to introduce a unique staking mechanism system that will enable our community to burn useless NFTs while earning the maximum amount of SOL that the Solana ecosystem can offer.",
+    "seller_fee_basis_points": 777,
+    "image": "https://www.mechcats.xyz/img/collection/255.png",
+    "external_url": "https://discord.gg/mechcats",
+    "edition": 1621,
+    "attributes": [
+        {
+            "trait_type": "Background",
+            "value": "Punk Street"
+        },
+        {
+            "trait_type": "Skin",
+            "value": "Ancient black"
+        },
+        {
+            "trait_type": "Clothes",
+            "value": "Bruiser"
+        },
+        {
+            "trait_type": "Headwear",
+            "value": "Corporal"
+        }
+    ],
+    "properties": {
+        "files": [
+            {
+                "uri": "https://www.mechcats.xyz/img/collection/255.png",
+                "type": "image/png"
+            }
+        ],
+        "category": "image",
+        "creators": [
+            {
+                "address": "HPuTgf6ssC4NoHyFpE8zJPyCvtyxneKvGpCaVfy5WZZD",
+                "share": 60
+            },
+            {
+                "address": "76GxzSL3sVS9yDyLg8KV7ntC49XDTjx7EKfVMwvMCQDq",
+                "share": 20
+            },
+            {
+                "address": "pip8vrFDZQtsnDp1G8nAKKuZQcmyzyPymaQxntvB5uB",
+                "share": 20
+            }
+        ]
+    }
+}
