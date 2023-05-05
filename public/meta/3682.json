@@ -1,0 +1,50 @@
+{
+    "name": "MechCats #3682",
+    "symbol": "MECH",
+    "description": "Welcome to the MechCats Project, a futuristic Cyberpunk collection to revolutionize the concept of NFTs!",
+    "seller_fee_basis_points": 777,
+    "image": "https://www.mechcats.xyz/img/collection/3682.png",
+    "external_url": "https://discord.gg/mechcats",
+    "edition": 1948,
+    "attributes": [
+        {
+            "trait_type": "Background",
+            "value": "Mainframe Panel"
+        },
+        {
+            "trait_type": "Skin",
+            "value": "Galaxy"
+        },
+        {
+            "trait_type": "Clothes",
+            "value": "Flag Weilder"
+        },
+        {
+            "trait_type": "Headwear",
+            "value": "Crocodile"
+        }
+    ],
+    "properties": {
+        "files": [
+            {
+                "uri": "https://www.mechcats.xyz/img/collection/3682.png",
+                "type": "image/png"
+            }
+        ],
+        "category": "image",
+        "creators": [
+            {
+                "address": "HPuTgf6ssC4NoHyFpE8zJPyCvtyxneKvGpCaVfy5WZZD",
+                "share": 60
+            },
+            {
+                "address": "76GxzSL3sVS9yDyLg8KV7ntC49XDTjx7EKfVMwvMCQDq",
+                "share": 20
+            },
+            {
+                "address": "pip8vrFDZQtsnDp1G8nAKKuZQcmyzyPymaQxntvB5uB",
+                "share": 20
+            }
+        ]
+    }
+}

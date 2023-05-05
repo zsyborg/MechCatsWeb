@@ -1,0 +1,54 @@
+{
+    "name": "MechCats Pioneer",
+    "symbol": "MECHCATS",
+    "description": "Welcome to the MechCats  Project, a futuristic Cyberpunk collection to revolutionize the concept of NFTs. The Pioneer NFT will have a special use case in future!",
+    "seller_fee_basis_points": 777,
+    "image": "https://www.mechcats.xyz/img/collection/Pioneer.png",
+    "external_url": "https://discord.gg/mechcats",
+    "edition": 3469,
+    "attributes": [
+        {
+            "trait_type": "Background",
+            "value": "Home Planet"
+        },
+        {
+            "trait_type": "Skin",
+            "value": "Patchwork"
+        },
+        {
+            "trait_type": "Clothes",
+            "value": "None"
+        },
+        {
+            "trait_type": "Headwear",
+            "value": "Head Cannon"
+        },
+        {
+            "trait_type": "Typography",
+            "value": "Pioneer"
+        }
+    ],
+    "properties": {
+        "files": [
+            {
+                "uri": "https://www.mechcats.xyz/img/collection/Pioneer.png",
+                "type": "image/png"
+            }
+        ],
+        "category": "image",
+        "creators": [
+            {
+                "address": "HPuTgf6ssC4NoHyFpE8zJPyCvtyxneKvGpCaVfy5WZZD",
+                "share": 60
+            },
+            {
+                "address": "76GxzSL3sVS9yDyLg8KV7ntC49XDTjx7EKfVMwvMCQDq",
+                "share": 20
+            },
+            {
+                "address": "pip8vrFDZQtsnDp1G8nAKKuZQcmyzyPymaQxntvB5uB",
+                "share": 20
+            }
+        ]
+    }
+}
