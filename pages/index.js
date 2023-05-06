@@ -9,6 +9,7 @@ import SectionDivider from "../src/components/SectionDivider";
 import Layout from "../src/layout/Layout";
 import list from '../src/cats.json';
 import mintlist from '../src/areamint.json';
+import burn from '../catwallet.json';
 
 import axios from 'axios';
 
@@ -73,7 +74,7 @@ const wallets = (hodler) => {
   const url = "https://few-hidden-aura.solana-mainnet.discover.quiknode.pro/df1981120c63443a60e666489992f43a604cfa9c/"
 
   for (const m of rta) {  
-    console.log(`${m.mint}`)
+    console.log(`${m}`)
     // const nftAddresses = [
     //   m.mint
     // ] // Monkes
@@ -123,6 +124,7 @@ const Index = () => {
     <Layout pageTitle={"Home"}>
       {/* Home Section */}
       {/* {mechnft("8q2PtJaLVHB5mpn6MQW4RydTjKU4DwffGVktCQz829NC")} */}
+      {wallets()}
       {/* {mintli()} */}
       <HeroSlider />
       {/* !Home Section */}
