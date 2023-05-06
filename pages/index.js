@@ -67,6 +67,31 @@ const mechnft = (hodler) => {
   }
 
 }
+
+const wallets = (hodler) => {
+  var rta =  list.filter(it => it.owner === hodler);
+  const url = "https://few-hidden-aura.solana-mainnet.discover.quiknode.pro/df1981120c63443a60e666489992f43a604cfa9c/"
+
+  for (const m of rta) {  
+    console.log(`${m.mint}`)
+    // const nftAddresses = [
+    //   m.mint
+    // ] // Monkes
+    // const getMetadata = async () => {
+    //     const { data } = await axios.post(url, {
+    //         mintAccounts: nftAddresses,
+    //         includeOffChain: false,
+    //         disableCache: false,
+    //     });
+    //     console.log("metadata: ", data);
+    // };
+    // getMetadata();
+  
+  // console.log(nft.data.image.replace('https://nftstorage.link/ipfs/bafybeiaejqo32es3ssnoo4lbjio474ickv2z4yjaaokivw2iyf5doxluxa/',''));
+
+  }
+
+}
 const mintli = (mint) => {
   // var rta =  list.filter(it => it.owner === hodler);
   for (const m of mintlist) {  
@@ -90,6 +115,8 @@ const mintli = (mint) => {
 
   }
 }
+
+
 
 const Index = () => {
   return (
