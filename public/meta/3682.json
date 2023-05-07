@@ -1,7 +1,7 @@
 {
     "name": "MechCats #3682",
-    "symbol": "MECH",
-    "description": "Welcome to the MechCats Project, a futuristic Cyberpunk collection to revolutionize the concept of NFTs!",
+    "symbol": "MECHCATS",
+    "description": "Welcome to the MechCats! A futuristic Cyberpunk Cats collection to revolutionize the concept of NFTs!",
     "seller_fee_basis_points": 777,
     "image": "https://www.mechcats.xyz/img/collection/3682.png",
     "external_url": "https://discord.gg/mechcats",
@@ -9,7 +9,7 @@
     "attributes": [
         {
             "trait_type": "Background",
-            "value": "Mainframe Panel"
+            "value": "Cream"
         },
         {
             "trait_type": "Skin",

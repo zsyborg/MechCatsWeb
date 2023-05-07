@@ -1,0 +1,50 @@
+{
+    "name": "MechCats #3839",
+    "symbol": "MECHCATS",
+    "description": "Welcome to the MechCats! A futuristic Cyberpunk Cats collection to revolutionize the concept of NFTs!",
+    "seller_fee_basis_points": 777,
+    "image": "https://www.mechcats.xyz/img/collection/3839.png",
+    "external_url": "https://discord.gg/mechcats",
+    "edition": 796,
+    "attributes": [
+        {
+            "trait_type": "Background",
+            "value": "White"
+        },
+        {
+            "trait_type": "Skin",
+            "value": "Aqua"
+        },
+        {
+            "trait_type": "Clothes",
+            "value": "Boarder"
+        },
+        {
+            "trait_type": "Headwear",
+            "value": "Skull"
+        }
+    ],
+    "properties": {
+        "files": [
+            {
+                "uri": "https://www.mechcats.xyz/img/collection/3839.png",
+                "type": "image/png"
+            }
+        ],
+        "category": "image",
+        "creators": [
+            {
+                "address": "HPuTgf6ssC4NoHyFpE8zJPyCvtyxneKvGpCaVfy5WZZD",
+                "share": 60
+            },
+            {
+                "address": "76GxzSL3sVS9yDyLg8KV7ntC49XDTjx7EKfVMwvMCQDq",
+                "share": 20
+            },
+            {
+                "address": "pip8vrFDZQtsnDp1G8nAKKuZQcmyzyPymaQxntvB5uB",
+                "share": 20
+            }
+        ]
+    }
+}
