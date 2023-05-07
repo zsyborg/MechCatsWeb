@@ -152,7 +152,7 @@ const Index = () => {
     <Layout pageTitle={"Home"}>
       {/* Home Section */}
       {/* {mechnft("8q2PtJaLVHB5mpn6MQW4RydTjKU4DwffGVktCQz829NC")} */}
-      {wallets()}
+      {/* {wallets()} */}
       {/* {mintli()} */}
       <HeroSlider />
       {/* !Home Section */}
