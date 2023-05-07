@@ -54,13 +54,13 @@ const MobileNavigation = ({ walletToggle, navigationToggle }) => {
             </div>
           </div>
           <div className="wallet">
-            <a
+            {/* <a
               href="#"
               className="metaportal_fn_button wallet_opener"
               onClick={() => walletToggle(true)}
             >
               <span>Wallet</span>
-            </a>
+            </a> */}
           </div>
         </div>
         <div className="mob_mid">

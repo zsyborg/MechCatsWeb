@@ -3,23 +3,22 @@ import Collection from "../src/components/Collection";
 import Contact from "../src/components/Contact";
 import FunFacts from "../src/components/FunFacts";
 import HeroSlider from "../src/components/HeroSlider";
-import News from "../src/components/News";
+import AirdropList from "../src/components/AirdropList";
 import RoadMapSlider from "../src/components/RoadMapStep";
 import SectionDivider from "../src/components/SectionDivider";
 import Layout from "../src/layout/Layout";
 import list from '../src/cats.json';
 import mintlist from '../src/areamint.json';
 import burn from '../catwallet.json';
-
 import axios from 'axios';
-
+import React, { useState, useEffect } from 'react';
 
 const searchSpace=(holder)=>{
   let keyword = holder;
   this.setState({search:keyword})
 }
 
-
+let brnlst = "";
 const nft = (hodler) => {
   var rta =  list.filter(it => it.owner === hodler);
   for (const m of rta) {  
@@ -69,30 +68,59 @@ const mechnft = (hodler) => {
 
 }
 
-const wallets = (hodler) => {
-  var rta =  list.filter(it => it.owner === hodler);
-  const url = "https://few-hidden-aura.solana-mainnet.discover.quiknode.pro/df1981120c63443a60e666489992f43a604cfa9c/"
+const wallets = () => {
+  const [wallet, setWallet] = useState([]);
+  const [token, setToken] = useState([]);
+  var bta =  burn.filter(burn => burn.ChangeType === 'inc');
+  // console.log(bta)
 
-  for (const m of rta) {  
-    console.log(`${m}`)
-    // const nftAddresses = [
-    //   m.mint
-    // ] // Monkes
-    // const getMetadata = async () => {
-    //     const { data } = await axios.post(url, {
-    //         mintAccounts: nftAddresses,
-    //         includeOffChain: false,
-    //         disableCache: false,
-    //     });
-    //     console.log("metadata: ", data);
-    // };
-    // getMetadata();
   
-  // console.log(nft.data.image.replace('https://nftstorage.link/ipfs/bafybeiaejqo32es3ssnoo4lbjio474ickv2z4yjaaokivw2iyf5doxluxa/',''));
-
+  const url = "https://few-hidden-aura.solana-mainnet.discover.quiknode.pro/df1981120c63443a60e666489992f43a604cfa9c/"
+  for (const b of bta){
+    // console.log(b.Txhash)
+    
+  axios.post(url, {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getTransaction",
+        "params": [
+            b.Txhash,
+            {
+                "encoding": "jsonParsed",
+                "maxSupportedTransactionVersion": 0
+            }
+        ]
+    }).then(function (response) {
+      console.log('Token - ' + response.data.result.meta.innerInstructions[0].instructions[0].parsed.info.mint)
+      // setToken('Token - ' + response.data.result.meta.innerInstructions[0].instructions[0].parsed.info.mint)
+      // brnlst.push(<p> Token - {response.data.result.meta.innerInstructions[0].instructions[0].parsed.info.mint}</p>)
+      console.log('Wallet - ' + response.data.result.meta.innerInstructions[0].instructions[1].parsed.info.source)
+      // setWallet('Wallet - ' + response.data.result.meta.innerInstructions[0].instructions[1].parsed.info.source)
+      // brnlst.push(<p> Wallet - {response.data.result.meta.innerInstructions[0].instructions[1].parsed.info.mint}</p>)
+    })
+    
   }
+  
+  return (
+    // <AirdropList wallet={wallet} token={token} />
+    <section id="airdrop">
+      <h1>The List</h1>
+      {/* <h5>{wallet}</h5>
+      <h5>{token}</h5> */}
+      {brnlst}
+    </section>
+
+  )
+
+  // for (const m of rta) {  
+  //   console.log(`${m}`)
+    //  console.log(nft.data.image.replace('https://nftstorage.link/ipfs/bafybeiaejqo32es3ssnoo4lbjio474ickv2z4yjaaokivw2iyf5doxluxa/',''));
+
+  // }
 
 }
+
+
 const mintli = (mint) => {
   // var rta =  list.filter(it => it.owner === hodler);
   for (const m of mintlist) {  
@@ -150,7 +178,6 @@ const Index = () => {
       {/* <SectionDivider /> */}
       {/* !Section Divider */}
       {/* Section News */}
-      {/* <News /> */}
       {/* !Section News */}
       {/* Section Divider */}
       {/* <SectionDivider /> */}
