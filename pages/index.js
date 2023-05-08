@@ -67,7 +67,7 @@ const mechnft = (hodler) => {
   }
 
 }
-
+/*
 const wallets = () => {
   const [wallet, setWallet] = useState([]);
   const [token, setToken] = useState([]);
@@ -107,10 +107,10 @@ const wallets = () => {
       <h1>The List</h1>
       {/* <h5>{wallet}</h5>
       <h5>{token}</h5> */}
-      {brnlst}
-    </section>
+    //   {brnlst}
+    // </section>
 
-  )
+  // )
 
   // for (const m of rta) {  
   //   console.log(`${m}`)
@@ -118,32 +118,32 @@ const wallets = () => {
 
   // }
 
-}
+// }
 
 
-const mintli = (mint) => {
-  // var rta =  list.filter(it => it.owner === hodler);
-  for (const m of mintlist) {  
-  axios.get('https://api.matrica.io/v1/nft/' + m + '/?apiKey=UzRTDzVkhGYd1Hwv_4IUy')
-.then(function (response) {
-  const nft = response
+// const mintli = (mint) => {
+//   // var rta =  list.filter(it => it.owner === hodler);
+//   for (const m of mintlist) {  
+//   axios.get('https://api.matrica.io/v1/nft/' + m + '/?apiKey=UzRTDzVkhGYd1Hwv_4IUy')
+// .then(function (response) {
+//   const nft = response
   
-  console.log(nft.data.image.replace('https://bafybeiaejqo32es3ssnoo4lbjio474ickv2z4yjaaokivw2iyf5doxluxa.ipfs.dweb.link/',''));
-})
-.catch(function (error) {
-  // handle error
-  console.log(error);
-})
-.finally(function () {
-  // console.log("-------------------------------");
-  // always executed
-});
-  // console.log(`Mint: ${m.mint}`)
-// console.log(rta[0].mint);
-// console.log(hodler);
+//   console.log(nft.data.image.replace('https://bafybeiaejqo32es3ssnoo4lbjio474ickv2z4yjaaokivw2iyf5doxluxa.ipfs.dweb.link/',''));
+// })
+// .catch(function (error) {
+//   // handle error
+//   console.log(error);
+// })
+// .finally(function () {
+//   // console.log("-------------------------------");
+//   // always executed
+// });
+//   // console.log(`Mint: ${m.mint}`)
+// // console.log(rta[0].mint);
+// // console.log(hodler);
 
-  }
-}
+//   }
+// }
 
 
 
