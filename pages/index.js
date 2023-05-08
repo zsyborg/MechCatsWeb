@@ -106,7 +106,7 @@ const wallets = () => {
     <section id="airdrop">
       <h1>The List</h1>
       {/* <h5>{wallet}</h5>
-      <h5>{token}</h5> */}
+      <h5>{token}</h5> */
     //   {brnlst}
     // </section>
 
