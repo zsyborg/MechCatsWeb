@@ -1,15 +1,15 @@
 {
     "name": "MechCats #233",
     "symbol": "MECHCATS",
-    "description": "Welcome to the MechCats! A futuristic Cyberpunk Cats collection to revolutionize the concept of NFTs!",
+    "description": "Welcome to the MechCats! A futuristic Cyberpunk based Cats collection to revolutionize the concept of NFTs!",
     "seller_fee_basis_points": 777,
     "image": "https://www.mechcats.xyz/img/collection/233.png",
-    "external_url": "https://discord.gg/mechcats",
+    "external_url": "https://mechcats.xyz/",
     "edition": 3879,
     "attributes": [
         {
             "trait_type": "Background",
-            "value": "Radiation Room"
+            "value": "Blue"
         },
         {
             "trait_type": "Skin",

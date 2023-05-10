@@ -1,15 +1,15 @@
 {
     "name": "MechCats #36",
     "symbol": "MECHCATS",
-    "description": "Welcome to the MechCats! A futuristic Cyberpunk Cats collection to revolutionize the concept of NFTs!",
+    "description": "Welcome to the MechCats! A futuristic Cyberpunk based Cats collection to revolutionize the concept of NFTs!",
     "seller_fee_basis_points": 777,
     "image": "https://www.mechcats.xyz/img/collection/36.png",
-    "external_url": "https://discord.gg/mechcats",
+    "external_url": "https://mechcats.xyz/",
     "edition": 952,
     "attributes": [
         {
             "trait_type": "Background",
-            "value": "Lost Planet"
+            "value": "red"
         },
         {
             "trait_type": "Skin",
@@ -36,14 +36,6 @@
             {
                 "address": "HPuTgf6ssC4NoHyFpE8zJPyCvtyxneKvGpCaVfy5WZZD",
                 "share": 60
-            },
-            {
-                "address": "DKz2KPZ6tdagawgtMjeRBQh4ixwPPHEqsWpxs9FDmKko",
-                "share": 20
-            },
-            {
-                "address": "HPuTgf6ssC4NoHyFpE8zJPyCvtyxneKvGpCaVfy5WZZD",
-                "share": 20
             },
             {
                 "address": "76GxzSL3sVS9yDyLg8KV7ntC49XDTjx7EKfVMwvMCQDq",

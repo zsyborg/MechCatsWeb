@@ -1,10 +1,10 @@
 {
     "name": "MechCats #3569",
     "symbol": "MECHCATS",
-    "description": "Welcome to the MechCats! A futuristic Cyberpunk Cats collection to revolutionize the concept of NFTs!",
+    "description": "Welcome to the MechCats! A futuristic Cyberpunk based Cats collection to revolutionize the concept of NFTs!",
     "seller_fee_basis_points": 777,
     "image": "https://www.mechcats.xyz/img/collection/3569.png",
-    "external_url": "https://discord.gg/mechcats",
+    "external_url": "https://mechcats.xyz/",
     "edition": 638,
     "attributes": [
         {
