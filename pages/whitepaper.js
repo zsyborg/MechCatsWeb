@@ -6,8 +6,12 @@ const Policy = () => {
       <PageBanner pageName={"White Paper"} />
       <div className="metaportal_fn_privacy">
         <div className="container small">
-          <h3 className="fn__maintitle" data-text="Glimpse of a Futuristic Future">
-            Glimpse of a Futuristic Future
+          
+          <h2>Mission & Vision</h2>
+          <p>Since the day we decided to derug Plutopia & Catlantis, few users gathered and decided that rugs needs to stop! The community is raging with anger. We all had enough and it needs to stop. Since day 1 our main goal is to tackle the issue of Rugs and also provide innovation on Solana Chain. We all love Solana for its blazing fast speeds and low Gas Fees! This white paper describes in brief about the core utiities. </p>
+          
+          <h3 className="fn__maintitle" data-text="Card Based Battle Game">
+            Card Based Battle Game
           </h3>
           <div className="fn_cs_divider">
             <div className="divider">
@@ -16,11 +20,30 @@ const Policy = () => {
             </div>
           </div>
           <p>
-            <strong>Suggested text:</strong> Our website address is:
-            https://frenify.net/envato/frenify/html/meta-portal/1/
+          We aim to create an NFT trading card game, An arena where players can compete with each other using NFTs they can mint. It will be a game of strategy and skill-based decisions, where players will have to use their cards in a way that either beats the opponent or protects themselves against the opponent.
+</p>
+<p>
+Each player will have a deck of 40-60 cards consisting of monsters, spells, traps, and abilities. The game will be turn-based, and each turn, the players can perform specific actions using a combination of the cards they have in their deck.
+
+The NFTs that the players will use in the game will be minted by them. The minting process will require the player to stake their MechCats NFTs to mine tokens and receive $GATO. The players will have the freedom to mint as many cards as they want based on the number of $GATOs they have in their wallet.
+
+You will be able to earn $GATO while staking your MechCats NFTs or buying it on Dex exchanges such as radium, orca, etc... Depending on the rarity of your MechCat, you will receive different payouts.  The more rare... the more $GATO you earn.
+
+</p>
+<p>
+Players can buy, sell, or trade their cars on the marketplace. This will provide players with a safe environment to negotiate with others and get the cards that they need to improve their deck. Since there will be repetitive NFTs, players will be able to trade with others. Furthermore, having repetitive cards creates the opportunity for players to trade and get the cards they don't have.
+
+One of the unique features of our game, which will make it stand out from other traditional games, is that players will be able to fuse the game NFTs they own to create new and more powerful NFTs. This feature will incentivize players to collect certain abilities and fuse them to create better NFT cards for the game.
+The fusion process will involve specific cards, together they will become more powerful and also rare.
+</p>
+<p>
+Our NFT project offers a new way of playing games while also creating an opportunity for players to enter the NFT space. The game provides a virtual environment where players can play, trade, sell, and collect unique NFTs. It is our mission to bring a new realm of excitement and thrill to the online gaming world by offering an NFT trading card game that's worthy of being on top.
+</p>
+<p>
+Exciting Prize Tournaments will also be added!
           </p>
-          <h3 className="fn__maintitle" data-text="Comments">
-            Comments
+          <h3 className="fn__maintitle" data-text="Marketplace">
+            Marketplace
           </h3>
           <div className="fn_cs_divider">
             <div className="divider">
@@ -29,20 +52,30 @@ const Policy = () => {
             </div>
           </div>
           <p>
-            Suggested text: When visitors leave comments on the site we collect
-            the data shown in the comments form, and also the {`visitor’s`} IP
-            address and browser user agent string to help spam detection.
+            <strong>Future Of Solana State Compression:</strong> We are buuilding a new Marketplace as we speak that will support trading and minting Compressed NFTs. The Marketplace will encourage newer projects to harness the potential of comprssed NFTs.
+            </p>
+            <h5 className="text-center">Why create a new Marketplace?</h5>
+            <p>
+              We all know that Solana has suffered from a lot of rug launches. This marketplace will tackle the issue of rug project listings, so the Soalana exosystem is safe, healthy and trustworthy. Crucial steps will be taken into consideration in order to get a project listed on the marketplace.
+              <br/><br/>Few key steps that will be taken to avoid rug listings:
+              <ol>
+                <li>Verification of Founders - Private Doxxing System including Founder's real identity </li>
+                <li>A discussion on the project's future with the founders and team involved </li>
+              </ol>
+            </p>
+            
+            <h5 className="text-center my-5">What is Compressed NFT?</h5>
+            
+            <p>
+             When it comes to building web3 experiences at scale, Solana has been the industry leader thanks to its unparalleled speed, minimal environmental impact, composability, and low gas fees. But now, it’s about to cost even less to build user-first web3 projects. Introducing state compression, a new way to store data directly on-chain that cuts down on cost by magnitudes of scale.
           </p>
           <p>
-            An anonymized string created from your email address (also called a
-            hash) may be provided to the Gravatar service to see if you are
-            using it. The Gravatar service White Paper is available here:
-            https://automattic.com/privacy/. After approval of your comment,
-            your profile picture is visible to the public in the context of your
-            comment.
+          Compressed NFTs are just like regular NFTs, only drastically cheaper — minting 100 million compressed NFTs costs about ◎50 to store on-chain, compared to ◎1.2mm for their uncompressed counterpart. <a href="https://solana.com/news/how-to-use-compressed-nfts-on-solana" className="text-white">
+          Learn more about how compressed NFTs work here.
+          </a>
           </p>
-          <h3 className="fn__maintitle" data-text="Media">
-            Media
+          <h3 className="fn__maintitle" data-text="SOL Wars">
+            SOL Wars
           </h3>
           <div className="fn_cs_divider">
             <div className="divider">
@@ -51,141 +84,49 @@ const Policy = () => {
             </div>
           </div>
           <p>
-            <strong>Suggested text:</strong> If you upload images to the
-            website, you should avoid uploading images with embedded location
-            data (EXIF GPS) included. Visitors to the website can download and
-            extract any location data from images on the website.
-          </p>
-          <h3 className="fn__maintitle" data-text="Cookies">
-            Cookies
-          </h3>
-          <div className="fn_cs_divider">
-            <div className="divider">
-              <span />
-              <span />
-            </div>
-          </div>
-          <p>
-            Suggested text: If you leave a comment on our site you may opt-in to
-            saving your name, email address and website in cookies. These are
-            for your convenience so that you do not have to fill in your details
-            again when you leave another comment. These cookies will last for
-            one year.
+            <strong>Intro:</strong> Communities use their NFTs and participate in a tournament. According to the number of participants the rounds are decided. Founders of both the communities come together and discuss the rewards and the traits damages and advantages.
           </p>
           <p>
-            If you visit our login page, we will set a temporary cookie to
-            determine if your browser accepts cookies. This cookie contains no
-            personal data and is discarded when you close your browser.
+          <strong>Core Gameplay:</strong>A total of 2 Community will enter the tournament at any given time. Comm users will use their NFTs to battle each other through the platform's mechanism. The traits here decide the outcome of the winner. The best example here would to provide will be similar like of a Pokemon battle
           </p>
           <p>
-            When you log in, we will also set up several cookies to save your
-            login information and your screen display choices. Login cookies
-            last for two days, and screen options cookies last for a year. If
-            you select {`"Remember Me"`}, your login will persist for two weeks.
-            If you log out of your account, the login cookies will be removed.
+          Pikachu - Level 35 is battling Starmie - Level 95<br/>
+Now usually Starmie should win because of the high level points, high attacks and defense, but here Pikachu has an advantage of being having an Electric trait/ability to eletricute Starmie and win!
+<ul>
+  <li>Users can battle in groups and individually too from their respective communities</li>
+  <li>A user can participate in multiple tournaments choosing either one of the side, not both. If Bored Apes & Crypto Punks are battling, a holder can participate in any one of them. Either BAYC or Crypto Punks</li>
+</ul>
           </p>
           <p>
-            If you edit or publish an article, an additional cookie will be
-            saved in your browser. This cookie includes no personal data and
-            simply indicates the post ID of the article you just edited. It
-            expires after 1 day.
+            <h5>Trait Engine</h5>
+            As we are putting the traits to battle and decide on the outcome of the winner. Few points to note here are
+<ul>
+  <li>Some communities will go well together in sync due to the nature of their traits</li>
+  <li>There will be moments where NFTs whose traits will not seem to go well. In this case the Founders of both communities and the Team of the platform will come together to discuss on the Trait damage, advantages and disadvantages</li>
+  <li>Nevertheless communities out ther have always innovated in unique surprising ways. Same will be achieved through this platform</li>
+</ul>
           </p>
+<h5>Pfft Why would you even make such a thing?</h5>
+<ul>
+  <li>This will bring more fun element back into NFTs</li>
+  <li>Users will get more engaged making their own innovative strategies. We will come to know more about our traits.
+</li>
+  <li>This is effective in terms of rather just trading, hodling and seeing the chat go dead many a times.</li>
+  <li>Sheer excitement during the whole event</li>
+  <li>Can also has a possibility of organising IRL events, but this point is just a thought</li>
+</ul>
+<p>
+
+This brings the fun element in battling with our NFTs with our lovely traits.
+Until now we always have been trading and holding NFTs, this platform gives us the ability to use our traits in a exciting new way. 
           <h3
             className="fn__maintitle"
-            data-text="Embedded content from other websites"
-          >
-            Embedded content from other websites
+            data-text=""
+            >
+            Suggestions are Welcomed!
           </h3>
-          <div className="fn_cs_divider">
-            <div className="divider">
-              <span />
-              <span />
-            </div>
-          </div>
-          <p>
-            <strong>Suggested text:</strong> Articles on this site may include
-            embedded content (e.g. videos, images, articles, etc.). Embedded
-            content from other websites behaves in the exact same way as if the
-            visitor has visited the other website.
-          </p>
-          <p>
-            These websites may collect data about you, use cookies, embed
-            additional third-party tracking, and monitor your interaction with
-            that embedded content, including tracking your interaction with the
-            embedded content if you have an account and are logged in to that
-            website.
-          </p>
-          <h3 className="fn__maintitle" data-text="Who we share your data with">
-            Who we share your data with
-          </h3>
-          <div className="fn_cs_divider">
-            <div className="divider">
-              <span />
-              <span />
-            </div>
-          </div>
-          <p>
-            <strong>Suggested text:</strong> If you request a password reset,
-            your IP address will be included in the reset email.
-          </p>
-          <h3
-            className="fn__maintitle"
-            data-text="How long we retain your data"
-          >
-            How long we retain your data
-          </h3>
-          <div className="fn_cs_divider">
-            <div className="divider">
-              <span />
-              <span />
-            </div>
-          </div>
-          <p>
-            <strong>Suggested text:</strong> If you leave a comment, the comment
-            and its metadata are retained indefinitely. This is so we can
-            recognize and approve any follow-up comments automatically instead
-            of holding them in a moderation queue.
-          </p>
-          <p>
-            For users that register on our website (if any), we also store the
-            personal information they provide in their user profile. All users
-            can see, edit, or delete their personal information at any time
-            (except they cannot change their username). Website administrators
-            can also see and edit that information.
-          </p>
-          <h3
-            className="fn__maintitle"
-            data-text="What rights you have over your data"
-          >
-            What rights you have over your data
-          </h3>
-          <div className="fn_cs_divider">
-            <div className="divider">
-              <span />
-              <span />
-            </div>
-          </div>
-          <p>
-            <strong>Suggested text:</strong> If you have an account on this
-            site, or have left comments, you can request to receive an exported
-            file of the personal data we hold about you, including any data you
-            have provided to us. You can also request that we erase any personal
-            data we hold about you. This does not include any data we are
-            obliged to keep for administrative, legal, or security purposes.
-          </p>
-          <h3 className="fn__maintitle" data-text="Where we send your data">
-            Where we send your data
-          </h3>
-          <div className="fn_cs_divider">
-            <div className="divider">
-              <span />
-              <span />
-            </div>
-          </div>
-          <p>
-            <strong>Suggested text:</strong> Visitor comments may be checked
-            through an automated spam detection service.
-          </p>
+            </p>
+          
         </div>
       </div>
     </Layout>

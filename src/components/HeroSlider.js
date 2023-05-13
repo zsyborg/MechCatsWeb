@@ -129,7 +129,7 @@ const HeroSlider = () => {
           data-align="center"
         >
           
-        <img src="/img/logo.png" width={444} className="homelogo" />
+        <img src="/img/logo.png" width={555} className="homelogo" />
         </h3>
 
         {/* Slider */}
