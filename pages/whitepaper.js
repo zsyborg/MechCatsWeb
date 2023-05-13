@@ -31,13 +31,13 @@ You will be able to earn $GATO while staking your MechCats NFTs or buying it on 
 
 </p>
 <p>
-Players can buy, sell, or trade their cars on the marketplace. This will provide players with a safe environment to negotiate with others and get the cards that they need to improve their deck. Since there will be repetitive NFTs, players will be able to trade with others. Furthermore, having repetitive cards creates the opportunity for players to trade and get the cards they don't have.
+Players can buy, sell, or trade their cars on the marketplace. This will provide players with a safe environment to negotiate with others and get the cards that they need to improve their deck. Since there will be repetitive NFTs, players will be able to trade with others. Furthermore, having repetitive cards creates the opportunity for players to trade and get the cards they wish to have.
 
 One of the unique features of our game, which will make it stand out from other traditional games, is that players will be able to fuse the game NFTs they own to create new and more powerful NFTs. This feature will incentivize players to collect certain abilities and fuse them to create better NFT cards for the game.
 The fusion process will involve specific cards, together they will become more powerful and also rare.
 </p>
 <p>
-Our NFT project offers a new way of playing games while also creating an opportunity for players to enter the NFT space. The game provides a virtual environment where players can play, trade, sell, and collect unique NFTs. It is our mission to bring a new realm of excitement and thrill to the online gaming world by offering an NFT trading card game that's worthy of being on top.
+Our NFT project offers a new way of playing games while also creating an opportunity for players to enter the NFT space. The game provides a virtual environment where players can play, trade, sell, and collect unique NFTs. It is our mission to bring a new realm of excitement and thrill to the online gaming world by offering an NFT trading card game that is worthy of being on top.
 </p>
 <p>
 Exciting Prize Tournaments will also be added!
@@ -59,8 +59,8 @@ Exciting Prize Tournaments will also be added!
               We all know that Solana has suffered from a lot of rug launches. This marketplace will tackle the issue of rug project listings, so the Soalana exosystem is safe, healthy and trustworthy. Crucial steps will be taken into consideration in order to get a project listed on the marketplace.
               <br/><br/>Few key steps that will be taken to avoid rug listings:
               <ol>
-                <li>Verification of Founders - Private Doxxing System including Founder's real identity </li>
-                <li>A discussion on the project's future with the founders and team involved </li>
+                <li>Verification of Founders - Private Doxxing System including Founder(s) real identity </li>
+                <li>A discussion on the future goals with the founders and team involved </li>
               </ol>
             </p>
             
@@ -87,7 +87,7 @@ Exciting Prize Tournaments will also be added!
             <strong>Intro:</strong> Communities use their NFTs and participate in a tournament. According to the number of participants the rounds are decided. Founders of both the communities come together and discuss the rewards and the traits damages and advantages.
           </p>
           <p>
-          <strong>Core Gameplay:</strong>A total of 2 Community will enter the tournament at any given time. Comm users will use their NFTs to battle each other through the platform's mechanism. The traits here decide the outcome of the winner. The best example here would to provide will be similar like of a Pokemon battle
+          <strong>Core Gameplay:</strong>A total of 2 Community will enter the tournament at any given time. Comm users will use their NFTs to battle each other through the platform. The traits here decide the outcome of the winner. The best example here would to provide will be similar like of a Pokemon battle
           </p>
           <p>
           Pikachu - Level 35 is battling Starmie - Level 95<br/>
