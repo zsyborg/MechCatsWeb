@@ -79,7 +79,7 @@ const RoadMapSlider = () => {
                       <p className="date">Mid 2024</p>
                       <h3 className="title">Partnerships</h3>
                       <p className="desc">
-                        2 is better than 1, 3 are wonderful than 2. United we Stand. Strategic partnerships will be made to improve the ecosystem! Can't spill more beans ;)
+                        2 is better than 1, 3 are wonderful than 2. United we Stand. Strategic partnerships will be made to improve the ecosystem! Will not spill more beans ;)
                       </p>
                     </div>
                   </div>
