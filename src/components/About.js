@@ -49,7 +49,6 @@ The Mechcats were fascinated with the concept of NFTs and saw them as a way to s
           </div>
         </div>
       </div>
-    
     </section>
   );
 };

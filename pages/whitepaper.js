@@ -120,13 +120,13 @@ Now usually Starmie should win because of the high level points, high attacks an
 This brings the fun element in battling with our NFTs with our lovely traits.
 Until now we always have been trading and holding NFTs, this platform gives us the ability to use our traits in a exciting new way. 
           <h3
-            className="fn__maintitle"
+            className="fn__maintitle my-4"
             data-text=""
             >
             Suggestions are Welcomed!
           </h3>
+          <small>Whitepaper Made on 2 May 2023</small>
             </p>
-          
         </div>
       </div>
     </Layout>

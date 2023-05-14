@@ -12,6 +12,10 @@ import mintlist from '../src/areamint.json';
 import burn from '../catwallet.json';
 import axios from 'axios';
 import React, { useState, useEffect } from 'react';
+import Image from 'next/image';
+
+
+
 
 const searchSpace=(holder)=>{
   let keyword = holder;
@@ -161,6 +165,9 @@ const Index = () => {
       {/* !Fun Facts */}
       {/* About Section */}
       <About />
+    <Image src="/img/MechVerse.jpg" width={2338} height="1506" objectFit='contain' alt="Mech Verse" />
+
+
       {/* !About Section */}
       {/* Section Divider */}
       {/* <SectionDivider /> */}
@@ -172,7 +179,7 @@ const Index = () => {
       {/* <SectionDivider /> */}
       {/* !Section Divider */}
       {/* Section RoadMap */}
-      {/* <RoadMapSlider /> */}
+      <RoadMapSlider />
       {/* !Section RoadMap */}
       {/* Section Divider */}
       {/* <SectionDivider /> */}
