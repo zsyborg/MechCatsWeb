@@ -81,17 +81,17 @@ const MobileNavigation = ({ walletToggle, navigationToggle }) => {
         <div className="mob_bot" style={{ display: toggle ? "block" : "none" }}>
           <ul>
             <li>
-              <a className="creative_link" href="#home">
+              <a className="creative_link" href="/home">
                 Home
               </a>
             </li>
             <li>
-              <a className="creative_link" href="#about">
+              <a className="creative_link" href="#lore">
                 About
               </a>
             </li>
             <li>
-              <a className="creative_link" href="#collection">
+              <a className="creative_link" href="#roadmap">
                 Collection
               </a>
             </li>

@@ -29,12 +29,12 @@ const Header = ({ walletToggle, navigationToggle }) => {
           <div className="nav" style={{ opacity: 1 }}>
             <ul>
               <li>
-                <Link href="/#home">
+                <Link href="/home">
                   <a className="creative_link">Home</a>
                 </Link>
               </li>
               <li>
-                <Link href="/#about">
+                <Link href="/#lore">
                   <a className="creative_link">The Lore</a>
                 </Link>
               </li>

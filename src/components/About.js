@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from 'next/image';
 const About = () => {
   return (
-    <section id="about">
+    <section id="lore">
       {/* About Shortcode */}
       <div className="fn_cs_about">
         <div className="left_part">

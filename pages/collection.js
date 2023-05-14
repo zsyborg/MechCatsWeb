@@ -8,9 +8,9 @@ const Collection = ({ getNfts, nfts }) => {
   useEffect(() => {
     getNfts();
   }, []);
-  const getSplitData = (type) => {
-    return type.split(" ").join("-");
-  };
+  // const getSplitData = (type) => {
+  //   return type.split(" ").join("-");
+  // };
   return (
     <Layout pageTitle={"Collection"}>
       <PageBanner pageName={"Collection"} />
@@ -31,27 +31,21 @@ const Collection = ({ getNfts, nfts }) => {
                 <div className="metaportal_fn_drops">
                   <ul className="grid">
                     {nfts &&
-                      nfts.map((nft, i) => (
+                      nfts.map((nft, edition) => (
                         <li
-                          className={
-                            getSplitData(nft.type) +
-                            " " +
-                            getSplitData(nft.special) +
-                            " " +
-                            getSplitData(nft.clothing)
-                          }
-                          key={i}
+                          className={nft.edition}
+                          key={edition}
                         >
                           <div className="nft__item">
                             <div className="img_holder">
-                              <img src={nft.image} alt="" />
-                              <Link href={`/nft/${nft.id}`}>
+                              <img src={nft.image} alt={nft.title} />
+                              {/* <Link href={`/nft/${nft.edition}`}>
                                 <a className="full_link" />
-                              </Link>
+                              </Link> */}
                             </div>
                             <div className="title_holder">
                               <h3 className="fn_title">
-                                <Link href={`/nft/${nft.id}`}>{nft.title}</Link>
+                                <Link href={`/nft/${nft.edition}`}>{nft.name}</Link>
                               </h3>
                             </div>
                           </div>

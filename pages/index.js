@@ -65,7 +65,7 @@ const mechnft = (hodler) => {
     //     console.log("metadata: ", data);
     // };
     // getMetadata();
-  
+  n
   // console.log(nft.data.image.replace('https://nftstorage.link/ipfs/bafybeiaejqo32es3ssnoo4lbjio474ickv2z4yjaaokivw2iyf5doxluxa/',''));
 
   }
@@ -165,7 +165,7 @@ const Index = () => {
       {/* !Fun Facts */}
       {/* About Section */}
       <About />
-    <Image src="/img/MechVerse.jpg" width={2338} height="1506" objectFit='contain' alt="Mech Verse" />
+    <Image src="/img/MechVerse.jpg" className="mb-5" width={2338} height="1506" objectFit='contain' alt="Mech Verse" />
 
 
       {/* !About Section */}

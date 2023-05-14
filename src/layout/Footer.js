@@ -12,7 +12,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noreferrer"
               >
-                Mecha Labs
+                Mech Labs
               </a>
             </p>
           </div>
