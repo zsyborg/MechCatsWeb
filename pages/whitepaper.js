@@ -9,7 +9,14 @@ const Policy = () => {
           
           <h2>Mission & Vision</h2>
           <p>Since the day we decided to derug Plutopia & Catlantis, few users gathered and decided that rugs needs to stop! The community is raging with anger. We all had enough and it needs to stop. Since day 1 our main goal is to tackle the issue of Rugs and also provide innovation on Solana Chain. We all love Solana for its blazing fast speeds and low Gas Fees! This white paper describes in brief about the core utiities. </p>
-          
+          <p>One of our our Mission is to establish physical stores that act as a central hub for crypto enthusiasts to come together, bond over coffee, exchanges thoughts on crypto, NFTs, and trade with each other. Additionally, we'll sell crypto/NFTs OTC and various merchandise from different collections. We will also be Collaborating with strong communities who will be looking to sell their Merchs at our locations.
+
+          <h2>Mission & Vision</h2>
+          <p>Our vision is to create a movement behind our Brand, create jobs for passionate and enthusiastic individuals in this space, who are dreaming to do what they love for living... that is our main vision. Our true reward will be based on this idea, coming from an environment where there is a lack of such a place, I understand the true need for one. This idea of this IRL store will truly be a dream vision I had for a long time now and now iam running with it. the support of the now and future members of the MechCats collection will be essential to execute this idea. </p>
+<p>In summary, we aim to create a space where you can interact with like-minded individuals on all things crypto, discover new people and ideas, while enjoying a nice cup of coffee.
+</p>
+        <p>We will utilize the revenue generated from our store to compensate our hardworking employees and MechCat's team. In addition, our valuable MechCat holders will receive dividends from our IRL stores, commensurate with the number of MechaCats in their possession. To ensure fairness, we have designed a payout mechanism that rewards long-term holders with higher payouts. We also value and recognize loyalty, and as a token of appreciation, we will introduce a loyalty program that entitles our MechCat NFT holders with special benefits. So, if you've had your MechCat NFT staked or in your wallet since its minting, you've earned the right to be treated like a VIP. At our establishment, we never underestimate the importance of loyalty, and we aim to reward our supporters accordingly.</p>
+        
           <h3 className="fn__maintitle" data-text="Card Based Battle Game">
             Card Based Battle Game
           </h3>

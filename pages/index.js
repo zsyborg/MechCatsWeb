@@ -71,7 +71,7 @@ const mechnft = (hodler) => {
   }
 
 }
-/*
+
 const wallets = () => {
   const [wallet, setWallet] = useState([]);
   const [token, setToken] = useState([]);
@@ -95,10 +95,10 @@ const wallets = () => {
             }
         ]
     }).then(function (response) {
-      console.log('Token - ' + response.data.result.meta.innerInstructions[0].instructions[0].parsed.info.mint)
+      console.log('Token - ' + response.data.result.meta.innerInstructions[0].instructions[0].parsed.info.mint + ' / Wallet - ' + response.data.result.meta.innerInstructions[0].instructions[1].parsed.info.source)
       // setToken('Token - ' + response.data.result.meta.innerInstructions[0].instructions[0].parsed.info.mint)
       // brnlst.push(<p> Token - {response.data.result.meta.innerInstructions[0].instructions[0].parsed.info.mint}</p>)
-      console.log('Wallet - ' + response.data.result.meta.innerInstructions[0].instructions[1].parsed.info.source)
+      // console.log()
       // setWallet('Wallet - ' + response.data.result.meta.innerInstructions[0].instructions[1].parsed.info.source)
       // brnlst.push(<p> Wallet - {response.data.result.meta.innerInstructions[0].instructions[1].parsed.info.mint}</p>)
     })
@@ -109,20 +109,19 @@ const wallets = () => {
     // <AirdropList wallet={wallet} token={token} />
     <section id="airdrop">
       <h1>The List</h1>
-      {/* <h5>{wallet}</h5>
-      <h5>{token}</h5> */
-    //   {brnlst}
-    // </section>
+      
+    {brnlst}
+    </section>
 
-  // )
+  )
 
   // for (const m of rta) {  
   //   console.log(`${m}`)
-    //  console.log(nft.data.image.replace('https://nftstorage.link/ipfs/bafybeiaejqo32es3ssnoo4lbjio474ickv2z4yjaaokivw2iyf5doxluxa/',''));
+  //    console.log(nft.data.image.replace('https://nftstorage.link/ipfs/bafybeiaejqo32es3ssnoo4lbjio474ickv2z4yjaaokivw2iyf5doxluxa/',''));
 
   // }
 
-// }
+}
 
 
 // const mintli = (mint) => {
@@ -156,7 +155,7 @@ const Index = () => {
     <Layout pageTitle={"Home"}>
       {/* Home Section */}
       {/* {mechnft("8q2PtJaLVHB5mpn6MQW4RydTjKU4DwffGVktCQz829NC")} */}
-      {/* {wallets()} */}
+      {wallets()}
       {/* {mintli()} */}
       <HeroSlider />
       {/* !Home Section */}

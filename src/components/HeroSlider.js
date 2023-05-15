@@ -216,7 +216,8 @@ const HeroSlider = () => {
         {/* Description */}
         <div className="fn_cs_desc">
           <p>
-          Welcome to the MechCats  Project, a futuristic Cyberpunk collection to revolutionize the concept of NFTs. We are proud to introduce a unique staking mechanism system that will enable our community to burn useless NFTs while earning the maximum amount of SOL that the Solana ecosystem can offer. 
+          Welcome to the MechCats verse, a dystopian Cyberpunk collection aimed to revolutionize the NFT space. We will be creating our own NFT MarketPlace for both compressed NFTs and regular existing ones. A very unique TCG platform will also be introduced, where those who hold our MechCat NFTs can stake it for $GATO to mint, buy TC cards from other players, use it for betting in the game or buy Merchs from our online store. We are also looking into opening IRL stores, we believe that is a huge necessity for that on the crypto space, since most of us degens don't have our very own environment to discuss all things crypto.
+
           <br/><br/>
 At MechCats, we believe in offering a completely novel experience to our users with unparalleled rewards. Our collection boasts of meticulously crafted cats, inspired by the cyberpunk era, and is a perfect blend of art and technology. The art of the project is crafted by a passionate and talented artist knon as EternalsEko.
           </p>
