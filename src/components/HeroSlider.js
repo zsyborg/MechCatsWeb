@@ -122,7 +122,7 @@ const HeroSlider = () => {
   };
 
   return (
-    <section id="home">
+    <section id="home" className="bg-home">
       
       {/* <div className="video_bg">
           <video src="/img/bg.mp4" autoPlay loop muted />

@@ -6516,3 +6516,10 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 .marketlist li{
 	width: auto !important;
 }
+
+.bg-home{
+	background-image: url('../img/779618.jpg');
+	background-size: cover;
+	background-attachment: fixed;
+	background-position: 0% 2%;
+}
