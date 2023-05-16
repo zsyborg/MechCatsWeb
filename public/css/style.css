@@ -6512,3 +6512,7 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 		color: #fff;
 	}
 }
+
+.marketlist li{
+	width: auto !important;
+}

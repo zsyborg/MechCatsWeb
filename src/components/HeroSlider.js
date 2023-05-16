@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { ParticlesDotBg } from "../ParticlesBackground";
 
 const HeroSlider = () => {
   // Hero slider
@@ -122,6 +123,18 @@ const HeroSlider = () => {
 
   return (
     <section id="home">
+      
+      {/* <div className="video_bg">
+          <video src="/img/bg.mp4" autoPlay loop muted />
+        </div>
+       */}
+
+        {/* BG */}
+        {/* <div className="canvas_bg"> */}
+          {/* <ParticlesDotBg /> */}
+          {/* <img src="../../public/img/779618.jpg" /> */}
+        {/* </div> */}
+        {/* !BG */}
       <div className="container">
         <h3
           className="fn__maintitle big"

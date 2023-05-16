@@ -6,7 +6,6 @@ import HeroSlider from "../src/components/HeroSlider";
 import AirdropList from "../src/components/AirdropList";
 import RoadMapSlider from "../src/components/RoadMapStep";
 import SectionDivider from "../src/components/SectionDivider";
-import { ParticlesDotBg } from "../src/ParticlesBackground";
 
 import Layout from "../src/layout/Layout";
 import list from '../src/cats.json';

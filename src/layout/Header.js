@@ -39,7 +39,7 @@ const Header = ({ walletToggle, navigationToggle }) => {
                 </Link>
               </li>
               <li>
-                <Link href="/#collection">
+                <Link href="/cybercafe">
                   <a className="creative_link">IRL Store</a>
                 </Link>
               </li>
@@ -48,11 +48,11 @@ const Header = ({ walletToggle, navigationToggle }) => {
                   <a className="creative_link">Games</a>
                 </Link>
               </li>
-              {/* <li>
-                <Link href="/#labs">
-                  <a className="creative_link">Labs</a>
+              <li>
+                <Link href="/market">
+                  <a className="creative_link">Marketplace</a>
                 </Link>
-              </li> */}
+              </li>
             </ul>
           </div>
           <div className="wallet">

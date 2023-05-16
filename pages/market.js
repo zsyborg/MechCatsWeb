@@ -9,9 +9,9 @@ const Blog = () => {
         <div className="container small text-center">
           <div className="bloglist pt-5">
 
-        <div className="my-5 flex-column pt-5 justify-content-center">
+        {/* <div className="my-5 flex-column pt-5 justify-content-center">
             <h3 className="markettitle my-5 mt-4">We are building a marketplace to support Compressed NFTs</h3>
-        </div>
+        </div> */}
 
             <ul className="fn-isotope">
               <li className="isotope-item">
@@ -20,37 +20,32 @@ const Blog = () => {
             
                   </div> */}
              
-                  <div className="image">
-                    <Link href="/blog-single">
-                      <a>
-                        <img src="/img/clab.jpg" alt="Compressed NFTs" />
-                      </a>
-                    </Link>
-                  </div>
-                  
+                 
                   <div className="title">
                 
                     <p>
-            <strong>Future Of Solana State Compression:</strong> We are buuilding a new Marketplace as we speak that will support trading and minting Compressed NFTs. The Marketplace will encourage newer projects to harness the potential of comprssed NFTs.
+            <strong>Future is Solana State Compression:</strong> We are building a new Marketplace as we speak that will support trading and minting Compressed NFTs. The Marketplace will encourage newer projects to harness the potential of comprssed NFTs.
             </p>
             <h5 className="text-center">Why create a new Marketplace?</h5>
             <p>
               We all know that Solana has suffered from a lot of rug launches. This marketplace will tackle the issue of rug project listings, so the Soalana exosystem is safe, healthy and trustworthy. Crucial steps will be taken into consideration in order to get a project listed on the marketplace.
               <br/><br/>Few key steps that will be taken to avoid rug listings:
-              <ol>
+              
+              <ol className="marketlist">
                 <li>Verification of Founders - Private Doxxing System including Founder(s) real identity </li>
                 <li>A discussion on the future goals with the founders and team involved </li>
               </ol>
             </p>
 
                   </div>
-                  {/* <div className="read_more">
+                  {/* <div className="image">
                     <Link href="/blog-single">
                       <a>
-                        <span>Read More</span>
+                        <img src="/img/clab.jpg" alt="Compressed NFTs" />
                       </a>
                     </Link>
                   </div> */}
+                  
                 </div>
               </li>
               <li className="isotope-item">
