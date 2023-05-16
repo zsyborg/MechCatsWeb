@@ -29,7 +29,7 @@ const Header = ({ walletToggle, navigationToggle }) => {
           <div className="nav" style={{ opacity: 1 }}>
             <ul>
               <li>
-                <Link href="/home">
+                <Link href="/">
                   <a className="creative_link">Home</a>
                 </Link>
               </li>
@@ -40,19 +40,19 @@ const Header = ({ walletToggle, navigationToggle }) => {
               </li>
               <li>
                 <Link href="/#collection">
-                  <a className="creative_link">Collection</a>
+                  <a className="creative_link">IRL Store</a>
                 </Link>
               </li>
               <li>
-                <Link href="/whitepaper">
-                  <a className="creative_link">White Paper</a>
+                <Link href="/GeFi">
+                  <a className="creative_link">Games</a>
                 </Link>
               </li>
-              <li>
+              {/* <li>
                 <Link href="/#labs">
                   <a className="creative_link">Labs</a>
                 </Link>
-              </li>
+              </li> */}
             </ul>
           </div>
           <div className="wallet">

@@ -41,9 +41,9 @@ const Navigation = ({ navigation, navigationToggle }) => {
                     target="_blank"
                     rel="noreferrer"
                   />
-                  <span className="icon">
+                  {/* <span className="icon">
                     <img src="/img/market/discord.png" alt="Discord Logo" />
-                  </span>
+                  </span> */}
                   <span className="text">Market Place</span>
                 </div>
               </li>

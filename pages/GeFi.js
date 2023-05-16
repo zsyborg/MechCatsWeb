@@ -1,0 +1,102 @@
+import Layout from "../src/layout/Layout";
+import PageBanner from "../src/layout/PageBanner";
+const Policy = () => {
+  return (
+    <Layout pageTitle={"Video Gam3"}>
+      <PageBanner pageName={"Video Game3"} />
+      <div className="metaportal_fn_privacy">
+        <div className="container small">
+          
+          <h3 className="fn__maintitle" data-text="Card Based Battle Game">
+            Card Based Battle Game
+          </h3>
+          <div className="fn_cs_divider">
+            <div className="divider">
+              <span />
+              <span />
+            </div>
+          </div>
+          <p>
+          We aim to create an NFT trading card game, An arena where players can compete with each other using NFTs they can mint. It will be a game of strategy and skill-based decisions, where players will have to use their cards in a way that either beats the opponent or protects themselves against the opponent.
+</p>
+<p>
+Each player will have a deck of 40-60 cards consisting of monsters, spells, traps, and abilities. The game will be turn-based, and each turn, the players can perform specific actions using a combination of the cards they have in their deck.
+
+The NFTs that the players will use in the game will be minted by them. The minting process will require the player to stake their MechCats NFTs to mine tokens and receive $GATO. The players will have the freedom to mint as many cards as they want based on the number of $GATOs they have in their wallet.
+
+You will be able to earn $GATO while staking your MechCats NFTs or buying it on Dex exchanges such as radium, orca, etc... Depending on the rarity of your MechCat, you will receive different payouts.  The more rare... the more $GATO you earn.
+
+</p>
+<p>
+Players can buy, sell, or trade their cars on the marketplace. This will provide players with a safe environment to negotiate with others and get the cards that they need to improve their deck. Since there will be repetitive NFTs, players will be able to trade with others. Furthermore, having repetitive cards creates the opportunity for players to trade and get the cards they wish to have.
+
+One of the unique features of our game, which will make it stand out from other traditional games, is that players will be able to fuse the game NFTs they own to create new and more powerful NFTs. This feature will incentivize players to collect certain abilities and fuse them to create better NFT cards for the game.
+The fusion process will involve specific cards, together they will become more powerful and also rare.
+</p>
+<p>
+Our NFT project offers a new way of playing games while also creating an opportunity for players to enter the NFT space. The game provides a virtual environment where players can play, trade, sell, and collect unique NFTs. It is our mission to bring a new realm of excitement and thrill to the online gaming world by offering an NFT trading card game that is worthy of being on top.
+</p>
+          <p>
+            Exciting Prize Tournaments will also be added!
+          </p>
+          
+          
+          <h3 className="fn__maintitle" data-text="SOL Wars">
+            SOL Wars
+          </h3>
+          <div className="fn_cs_divider">
+            <div className="divider">
+              <span />
+              <span />
+            </div>
+          </div>
+          <p>
+            <strong>Intro:</strong> Communities use their NFTs and participate in a tournament. According to the number of participants the rounds are decided. Founders of both the communities come together and discuss the rewards and the traits damages and advantages.
+          </p>
+          <p>
+          <strong>Core Gameplay:</strong>A total of 2 Community will enter the tournament at any given time. Comm users will use their NFTs to battle each other through the platform. The traits here decide the outcome of the winner. The best example here would to provide will be similar like of a Pokemon battle
+          </p>
+          <p>
+          Pikachu - Level 35 is battling Starmie - Level 95<br/>
+Now usually Starmie should win because of the high level points, high attacks and defense, but here Pikachu has an advantage of being having an Electric trait/ability to eletricute Starmie and win!
+<ul>
+  <li>Users can battle in groups and individually too from their respective communities</li>
+  <li>A user can participate in multiple tournaments choosing either one of the side, not both. If Bored Apes & Crypto Punks are battling, a holder can participate in any one of them. Either BAYC or Crypto Punks</li>
+</ul>
+          </p>
+          <p>
+            <h5>Trait Engine</h5>
+            As we are putting the traits to battle and decide on the outcome of the winner. Few points to note here are
+<ul>
+  <li>Some communities will go well together in sync due to the nature of their traits</li>
+  <li>There will be moments where NFTs whose traits will not seem to go well. In this case the Founders of both communities and the Team of the platform will come together to discuss on the Trait damage, advantages and disadvantages</li>
+  <li>Nevertheless communities out ther have always innovated in unique surprising ways. Same will be achieved through this platform</li>
+</ul>
+          </p>
+<h5>Pfft Why would you even make such a thing?</h5>
+<ul>
+  <li>This will bring more fun element back into NFTs</li>
+  <li>Users will get more engaged making their own innovative strategies. We will come to know more about our traits.
+</li>
+  <li>This is effective in terms of rather just trading, hodling and seeing the chat go dead many a times.</li>
+  <li>Sheer excitement during the whole event</li>
+  <li>Can also has a possibility of organising IRL events, but this point is just a thought</li>
+</ul>
+<p>
+
+This brings the fun element in battling with our NFTs with our lovely traits.
+Until now we always have been trading and holding NFTs, this platform gives us the ability to use our traits in a exciting new way. 
+</p>
+          <h3
+            className="fn__maintitle my-4"
+            data-text=""
+            >
+            Suggestions are Welcomed!
+          </h3>
+          
+        </div>
+      </div>
+    </Layout>
+  );
+};
+export default Policy;

@@ -128,10 +128,8 @@ const HeroSlider = () => {
           data-text=""
           data-align="center"
         >
-          
-        <img src="/img/logo.png" width={555} className="homelogo" />
+          <img src="/img/logo.png" width={555} className="homelogo" />
         </h3>
-
         {/* Slider */}
         <div className="fn_cs_slider" data-responsive="on">
           <div className="slider_top">
@@ -139,7 +137,7 @@ const HeroSlider = () => {
             <ul>
               <li className="prev" data-index={1}>
                 <div className="item">
-                  <img src="/img/1x1.jpg" alt="" />
+                  <img src="/img/slider/1.png" alt="" />
                   <div className="item_in">
                     <div className="img" data-bg-img="/img/slider/1.png" />
                   </div>
@@ -147,7 +145,7 @@ const HeroSlider = () => {
               </li>
               <li className="active" data-index={2}>
                 <div className="item">
-                  <img src="/img/1x1.jpg" alt="" />
+                  <img src="/img/slider/2.png" alt="" />
                   <div className="item_in">
                     <div className="img" data-bg-img="/img/slider/2.png" />
                   </div>
@@ -155,7 +153,13 @@ const HeroSlider = () => {
               </li>
               <li className="next" data-index={3}>
                 <div className="item has_video">
-                  <img src="/img/1x1.jpg" alt="" />
+                  <img src="/img/slider/3.png" alt="" />
+                  {/* <a
+                    className="popup-youtube metaportal_fn_videobutton"
+                    href="https://www.youtube.com/embed/7e90gBu4pas"
+                  >
+                    <img src="/svg/play.svg" alt="" className="fn__svg" />
+                  </a> */}
                   <div className="item_in">
                     <div className="img" data-bg-img="/img/slider/3.png" />
                   </div>
@@ -163,7 +167,7 @@ const HeroSlider = () => {
               </li>
               <li className="next2" data-index={4}>
                 <div className="item">
-                  <img src="/img/1x1.jpg" alt="" />
+                  <img src="/img/slider/4.png" alt="" />
                   <div className="item_in">
                     <div className="img" data-bg-img="/img/slider/4.png" />
                   </div>
@@ -171,7 +175,7 @@ const HeroSlider = () => {
               </li>
               <li data-index={5}>
                 <div className="item">
-                  <img src="/img/1x1.jpg" alt="" />
+                  <img src="/img/slider/5.png" alt="" />
                   <div className="item_in">
                     <div className="img" data-bg-img="/img/slider/5.png" />
                   </div>
@@ -179,7 +183,7 @@ const HeroSlider = () => {
               </li>
               <li data-index={6}>
                 <div className="item">
-                  <img src="/img/1x1.jpg" alt="" />
+                  <img src="/img/slider/6.png" alt="" />
                   <div className="item_in">
                     <div className="img" data-bg-img="/img/slider/6.png" />
                   </div>
@@ -187,7 +191,7 @@ const HeroSlider = () => {
               </li>
               <li className="prev2" data-index={7}>
                 <div className="item">
-                  <img src="/img/1x1.jpg" alt="" />
+                  <img src="/img/slider/7.png" alt="" />
                   <div className="item_in">
                     <div className="img" data-bg-img="/img/slider/7.png" />
                   </div>
@@ -215,20 +219,13 @@ const HeroSlider = () => {
         {/* !Slider */}
         {/* Description */}
         <div className="fn_cs_desc">
-          <p>
+        <p>
           Welcome to the MechCats verse, a dystopian Cyberpunk collection aimed to revolutionize the NFT space. We will be creating our own NFT MarketPlace for both compressed NFTs and regular existing ones. A very unique TCG platform will also be introduced, where those who hold our MechCat NFTs can stake it for $GATO to mint, buy TC cards from other players, use it for betting in the game or buy Merchs from our online store. We are also looking into opening IRL stores, we believe that is a huge necessity for that on the crypto space, since most of us degens don't have our very own environment to discuss all things crypto.
 
           <br/><br/>
 At MechCats, we believe in offering a completely novel experience to our users with unparalleled rewards. Our collection boasts of meticulously crafted cats, inspired by the cyberpunk era, and is a perfect blend of art and technology. The art of the project is crafted by a passionate and talented artist knon as EternalsEko.
           </p>
-          {/* <a
-            href="https://opensea.io/"
-            className="metaportal_fn_button"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span>Buy On Secondary</span>
-          </a> */}
+         
         </div>
         {/* !Description */}
       </div>

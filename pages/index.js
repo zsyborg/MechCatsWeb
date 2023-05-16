@@ -6,6 +6,8 @@ import HeroSlider from "../src/components/HeroSlider";
 import AirdropList from "../src/components/AirdropList";
 import RoadMapSlider from "../src/components/RoadMapStep";
 import SectionDivider from "../src/components/SectionDivider";
+import { ParticlesDotBg } from "../src/ParticlesBackground";
+
 import Layout from "../src/layout/Layout";
 import list from '../src/cats.json';
 import mintlist from '../src/areamint.json';
@@ -154,6 +156,7 @@ const Index = () => {
   return (
     <Layout pageTitle={"Home"}>
       {/* Home Section */}
+      
       {/* {mechnft("8q2PtJaLVHB5mpn6MQW4RydTjKU4DwffGVktCQz829NC")} */}
       {/* {wallets()} */}
       {/* {mintli()} */}
