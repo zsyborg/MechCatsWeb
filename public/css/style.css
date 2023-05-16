@@ -2001,7 +2001,7 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 }
 .blog__item{
 	padding: 40px;
-	border: 1px solid rgba(255,255,255,.15);
+	border: 1px solid rgba(255, 255, 255, 0.15);
 	border-radius: 10px;
 	box-shadow: 0px 5px 20px rgba(0,0,0,0.25);
 }
@@ -6530,5 +6530,16 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 	background-image: url('../img/MechVerseBack.jpg');
 	background-size: cover;
 	background-attachment: fixed;
-	background-position: 0% 2%;
+}
+
+.bgcafe{
+	background-image: url('../img/cafebg.jpg');
+	background-size: cover;
+	background-attachment: fixed;
+
+}
+
+
+.blog__item{
+	background-color: rgba(29, 4, 65, 0.8);
 }

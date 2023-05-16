@@ -4,6 +4,7 @@ import PageBanner from "../src/layout/PageBanner";
 const Blog = () => {
   return (
     <Layout pageTitle={"Cafe 3.0"}>
+      <div className="bgcafe">
       <PageBanner pageName={"Cafe 3.0"} />
       <div className="metaportal_fn_bloglist">
         <div className="container small">
@@ -56,6 +57,7 @@ const Blog = () => {
           
         </div>
       </div>
+      </div>  
     </Layout>
   );
 };
