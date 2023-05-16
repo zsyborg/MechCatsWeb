@@ -1303,9 +1303,15 @@ a.full_link{
 }
 .fn_cs_desc p{
 	margin: 0;
-	font-size: 24px;
+	font-size: 18px;
 	line-height: 34px;
 	margin-bottom: 41px;
+	font-weight: bold;
+	color: white;
+	background-color: rgba(28, 6, 56, 0.58);
+	padding: 2em;
+	border-top-left-radius: 1em;
+	border-bottom-right-radius: 1em;
 }
 
 
@@ -1429,7 +1435,7 @@ a.full_link{
 	display: -ms-flex;
 	display: -o-flex;
 	display: flex;
-	margin-bottom: 150px;
+	margin-bottom: 50px;
 }
 .fn_cs_about .left_part{
 	width: 57%;
@@ -5639,6 +5645,9 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 	}
 }
 @media(max-width: 480px){
+	.homelogo{
+		display: none;
+	}
 	.metaportal_fn_pnb .fn_trigger{
 		left: 0;
 		margin-left: 0;
@@ -5708,7 +5717,7 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 
 /* Since v3.0 */
 #roadmap{
-	padding: 144px 0 150px 0;
+	padding: 55px 0 55px 0;
 }
 #roadmap .fn__maintitle {
     margin-bottom: 140px;
@@ -6518,7 +6527,7 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 }
 
 .bg-home{
-	background-image: url('../img/779618.jpg');
+	background-image: url('../img/MechVerseBack.jpg');
 	background-size: cover;
 	background-attachment: fixed;
 	background-position: 0% 2%;

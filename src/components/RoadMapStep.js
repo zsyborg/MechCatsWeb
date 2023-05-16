@@ -3,7 +3,7 @@ import { roadMapProps } from "../sliderProps";
 
 const RoadMapSlider = () => {
   return (
-    <section id="roadmap" className="mt-5">
+    <section id="roadmap">
       <div className="container">
         <h3
           className="fn__maintitle big"
