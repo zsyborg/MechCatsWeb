@@ -3,7 +3,7 @@ import { roadMapProps } from "../sliderProps";
 
 const RoadMapSlider = () => {
   return (
-    <section id="roadmap">
+    <section id="roadmap" className="mt-5">
       <div className="container">
         <h3
           className="fn__maintitle big"
@@ -53,7 +53,7 @@ const RoadMapSlider = () => {
                       <p className="date">July -  October 2023</p>
                       <h3 className="title">Game Launch</h3>
                       <p className="desc">
-                        Either Sol Wars or the Card Battle Game will be built and launched in this year itself. Both of the games mentioned in Whitepaper are interestingly exciting!
+                        Either Sol Wars or the Card Battle Game will be built and launched in this year itself. Both of the games mentioned in <a href="/whitepaper">Whitepaper</a> are interestingly exciting!
                       </p>
                     </div>
                   </div>

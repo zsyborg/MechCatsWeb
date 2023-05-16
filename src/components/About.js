@@ -7,13 +7,13 @@ const About = () => {
       <div className="fn_cs_about">
         <div className="left_part">
           <div className="img">
-            <div className="img_in" data-bg-img="/img/collection/5.png">
+            <div className="img_in" data-bg-img="/img/MechStreet.jpg">
               <img src="/img/collection/5.png" alt="cat" />
             </div>
           </div>
           <div className="bg_overlay">
             <div className="bg_color" />
-            <div className="bg_image" data-bg-img="/img/collection/5.png" />
+            <div className="bg_image" data-bg-img="/img/MechStreet.jpg" />
           </div>
         </div>
         <div className="right_part">

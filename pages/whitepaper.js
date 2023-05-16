@@ -47,8 +47,8 @@ The fusion process will involve specific cards, together they will become more p
 <p>
 Our NFT project offers a new way of playing games while also creating an opportunity for players to enter the NFT space. The game provides a virtual environment where players can play, trade, sell, and collect unique NFTs. It is our mission to bring a new realm of excitement and thrill to the online gaming world by offering an NFT trading card game that is worthy of being on top.
 </p>
-<p>
-Exciting Prize Tournaments will also be added!
+          <p>
+            Exciting Prize Tournaments will also be added!
           </p>
           <h3 className="fn__maintitle" data-text="Marketplace">
             Marketplace

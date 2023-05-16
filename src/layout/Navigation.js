@@ -22,29 +22,29 @@ const Navigation = ({ navigation, navigationToggle }) => {
           <div className="list_holder">
             <ul className="metaportal_fn_items">
               <li>
-                <div className="item">
+                <div className="">
                   <a
                     href="https://opensea.io/"
                     target="_blank"
                     rel="noreferrer"
                   />
-                  <span className="icon">
-                    <img src="/img/market/opensea.png" alt="" />
+                    <img src="/img/logo.png" alt="" />
+                  {/* <span className="icon">
                   </span>
-                  <span className="text">Opensea</span>
+                  <span className="text">Opensea</span> */}
                 </div>
               </li>
               <li>
                 <div className="item">
                   <a
-                    href="https://discord.com/"
+                    href="https://discord.gg/mechcats"
                     target="_blank"
                     rel="noreferrer"
                   />
                   <span className="icon">
-                    <img src="/img/market/discord.png" alt="" />
+                    <img src="/img/market/discord.png" alt="Discord Logo" />
                   </span>
-                  <span className="text">Discord</span>
+                  <span className="text">Market Place</span>
                 </div>
               </li>
             </ul>
@@ -76,7 +76,7 @@ const Navigation = ({ navigation, navigationToggle }) => {
                 </a>
                
               </li> */}
-              <li>
+              {/* <li>
                 <Link href="#nft/1">
                   <a onClick={() => navigationToggle(false)}>
                     <span className="creative_link">Mint Page</span>
@@ -89,20 +89,20 @@ const Navigation = ({ navigation, navigationToggle }) => {
                     <span className="creative_link">Collection</span>
                   </a>
                 </Link>
-              </li>
+              </li> */}
            
             </ul>
           </div>
           <div className="info_holder">
             <div className="copyright">
               <p>
-                Powered by{" "}
+                Powered by {""}
                 <a
                   href=""
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Mecha Labs
+                  Mech Labs
                 </a>
               </p>
             </div>

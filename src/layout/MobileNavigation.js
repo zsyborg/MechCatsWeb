@@ -13,7 +13,7 @@ const MobileNavigation = ({ walletToggle, navigationToggle }) => {
               <span />
             </div>
             <div className="social">
-              <ul>
+              {/* <ul>
                 <li>
                   <a
                     href="https://www.facebook.com/"
@@ -50,7 +50,7 @@ const MobileNavigation = ({ walletToggle, navigationToggle }) => {
                     Ln.
                   </a>
                 </li>
-              </ul>
+              </ul> */}
             </div>
           </div>
           <div className="wallet">
@@ -81,21 +81,21 @@ const MobileNavigation = ({ walletToggle, navigationToggle }) => {
         <div className="mob_bot" style={{ display: toggle ? "block" : "none" }}>
           <ul>
             <li>
-              <a className="creative_link" href="/home">
+              <a className="creative_link" href="/">
                 Home
               </a>
             </li>
             <li>
               <a className="creative_link" href="#lore">
-                About
+                The Lore
               </a>
             </li>
             <li>
-              <a className="creative_link" href="#roadmap">
-                Collection
+              <a className="creative_link" href="/whitepaper">
+                Whitepaper
               </a>
             </li>
-            <li>
+            {/* <li>
               <a className="creative_link" href="#news">
                 Blog
               </a>
@@ -104,7 +104,7 @@ const MobileNavigation = ({ walletToggle, navigationToggle }) => {
               <a className="creative_link" href="#contact">
                 Contact
               </a>
-            </li>
+            </li> */}
           </ul>
         </div>
       </div>
