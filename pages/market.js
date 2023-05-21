@@ -3,14 +3,16 @@ import Layout from "../src/layout/Layout";
 import PageBanner from "../src/layout/PageBanner";
 const Blog = () => {
   return (
-    <Layout pageTitle={"Marketplace"}>
-      <PageBanner pageName={"Marketplace"} />
+    <Layout pageTitle={"Agora"}>
+      <div className="bgagora">
+
+      <PageBanner pageName={"Agora"} />
       <div className="metaportal_fn_bloglist">
         <div className="container small text-center">
           <div className="bloglist pt-5">
 
         {/* <div className="my-5 flex-column pt-5 justify-content-center">
-            <h3 className="markettitle my-5 mt-4">We are building a marketplace to support Compressed NFTs</h3>
+            <h3 className="markettitle my-5 mt-4">We are building a Agora to support Compressed NFTs</h3>
         </div> */}
 
             <ul className="fn-isotope">
@@ -24,11 +26,11 @@ const Blog = () => {
                   <div className="title">
                 
                     <p>
-            <strong>Future is Solana State Compression:</strong> We are building a new Marketplace as we speak that will support trading and minting Compressed NFTs. The Marketplace will encourage newer projects to harness the potential of comprssed NFTs.
+            <strong>Future is Solana State Compression:</strong> We are building a new Marketplace named as Agora as we speak that will support trading and minting Compressed NFTs. Agora will encourage newer projects to harness the potential of comprssed NFTs.
             </p>
-            <h5 className="text-center">Why create a new Marketplace?</h5>
+            <h5 className="text-center">Why create Agora?</h5>
             <p>
-              We all know that Solana has suffered from a lot of rug launches. This marketplace will tackle the issue of rug project listings, so the Soalana exosystem is safe, healthy and trustworthy. Crucial steps will be taken into consideration in order to get a project listed on the marketplace.
+              We all know that Solana has suffered from a lot of rug launches. Agora will tackle the issue of rug project listings, so the Soalana exosystem is safe, healthy and trustworthy. Crucial steps will be taken into consideration in order to get a project listed on the Agora.
               <br/><br/>Few key steps that will be taken to avoid rug listings:
               
               <ol className="marketlist">
@@ -40,8 +42,8 @@ const Blog = () => {
                   </div>
                   {/* <div className="image">
                     <Link href="/blog-single">
-                      <a>
-                        <img src="/img/clab.jpg" alt="Compressed NFTs" />
+                    <a>
+                    <img src="/img/clab.jpg" alt="Compressed NFTs" />
                       </a>
                     </Link>
                   </div> */}
@@ -53,7 +55,7 @@ const Blog = () => {
                   {/* <div className="counter">
                     <span className="cc">
                       <span></span>
-                    </span>
+                      </span>
                   </div> */}
                  
                   <div className="title">
@@ -85,7 +87,8 @@ const Blog = () => {
           
         </div>
       </div>
-    </Layout>
+    </div>
+  </Layout>
   );
 };
 export default Blog;

@@ -6539,6 +6539,13 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 
 }
 
+.bgagora{
+	background-image: url('../img/bgclab.png');
+	background-size: cover;
+	background-attachment: fixed;
+
+}
+
 
 .blog__item{
 	background-color: rgba(29, 4, 65, 0.8);
@@ -6546,4 +6553,8 @@ a.metaportal_fn_videobutton:hover .fn__svg,
 
 .bleu{
 	font-weight: bold;
+}
+
+.tm{
+	padding-top: 100px;
 }
