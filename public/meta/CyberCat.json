@@ -1,0 +1,32 @@
+{
+    "name": "MechCats CyberCat",
+    "symbol": "MECHCATS",
+    "description": "SnaggleTooth was born when an experiment went wrong while cloning a cat. The DNA Anamoly went into strange transformations while inside of the Hadron Collider at CERN Facility ",
+    "seller_fee_basis_points": 777,
+    "image": "https://www.mechcats.xyz/img/collection/CyberCat.png",
+    "edition": 4205,
+    "external_url": "https://discord.gg/mechcats",
+    "properties": {
+        "files": [
+            {
+                "uri": "https://www.mechcats.xyz/img/collection/CyberCat.png",
+                "type": "image/png"
+            }
+        ],
+        "category": "image",
+        "creators": [
+            {
+                "address": "HPuTgf6ssC4NoHyFpE8zJPyCvtyxneKvGpCaVfy5WZZD",
+                "share": 60
+            },
+            {
+                "address": "76GxzSL3sVS9yDyLg8KV7ntC49XDTjx7EKfVMwvMCQDq",
+                "share": 20
+            },
+            {
+                "address": "pip8vrFDZQtsnDp1G8nAKKuZQcmyzyPymaQxntvB5uB",
+                "share": 20
+            }
+        ]
+    }
+}
